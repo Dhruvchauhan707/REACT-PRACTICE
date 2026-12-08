@@ -1,0 +1,22 @@
+CONCEPT 05: SPA VS MPA
+
+1. SPA - Single Page Application
+A SPA loads an application shell and updates parts of the page as users interact, often without requesting a completely new HTML document for every navigation.
+
+2. MPA - Multi Page Application
+An MPA commonly navigates by requesting a new page/document from the server for different routes.
+
+3. Comparison
+- SPA: navigation can feel smooth after initial loading.
+- SPA: client-side JavaScript often handles route changes and UI state.
+- MPA: each navigation commonly loads a new document.
+- MPA: server-rendered pages can be straightforward and work well for many sites.
+- Both approaches can be fast and SEO-friendly when designed correctly.
+
+4. Important note
+React is often used to build SPAs, but React can also be used in other rendering approaches and frameworks.
+
+5. Practice tasks
+- Give two examples of applications that may use SPA navigation.
+- Give two examples of websites that may use multiple page loads.
+- Explain one advantage and one trade-off of SPA architecture.

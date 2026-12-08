@@ -1,0 +1,38 @@
+CONCEPT 12: REACT RENDERING
+
+1. What does rendering mean?
+Rendering is the process where React calls components to determine what the UI should look like for the current props and state.
+
+2. Initial render
+When an application starts, React renders the root component tree and commits the resulting UI to the page.
+
+3. Re-render
+A component may render again when its state changes, when its parent renders with changed inputs, or when context it uses changes. React can skip some work through optimizations, but do not assume every render always changes the DOM.
+
+4. Important distinction
+A render means React runs component rendering logic. It does not necessarily mean every DOM node is recreated.
+
+5. Simple example
+```jsx
+import { useState } from "react";
+
+function App() {
+  const [message, setMessage] = useState("Hello");
+
+  return (
+    <main>
+      <h1>{message}</h1>
+      <button onClick={() => setMessage("Welcome to React")}>
+        Change message
+      </button>
+    </main>
+  );
+}
+
+export default App;
+```
+
+6. Practice tasks
+- Change a heading when a button is clicked.
+- Add a second state value and update it independently.
+- Explain the difference between a render and a DOM update.

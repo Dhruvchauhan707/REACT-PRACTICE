@@ -1,0 +1,18 @@
+CONCEPT 04: LIBRARY VS FRAMEWORK
+
+1. Library
+A library is a collection of reusable code that you call when you need it. You generally decide how to structure and control your application.
+
+2. Framework
+A framework provides a broader structure and conventions for building an application. It often controls more of the application flow and calls your code at defined points.
+
+3. React
+React is commonly described as a JavaScript UI library because its core focus is building user interfaces. Developers choose additional tools for routing, data fetching, and other needs.
+
+4. Analogy
+A library is like choosing tools from a toolbox. A framework is more like following a prepared building system with defined rules.
+
+5. Practice tasks
+- Define library and framework in your own words.
+- Explain why React is called a UI library.
+- Research one JavaScript framework and compare its responsibilities with React.

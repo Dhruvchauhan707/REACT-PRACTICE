@@ -1,0 +1,48 @@
+CONCEPT 03: REACT VS JAVASCRIPT
+
+1. JavaScript
+JavaScript is a programming language. It provides variables, functions, arrays, objects, events, promises, DOM APIs, and more.
+
+2. React
+React is a JavaScript library used to build user interfaces. It uses JavaScript and adds a component model and a declarative way to describe UI.
+
+3. Comparison
+- JavaScript is a language; React is a library.
+- JavaScript can manipulate the DOM directly; React apps usually describe UI through components and state.
+- JavaScript works without React; React depends on JavaScript.
+- React does not replace JavaScript fundamentals.
+
+4. Plain JavaScript example
+```js
+const button = document.querySelector("#likeButton");
+const countText = document.querySelector("#count");
+
+let count = 0;
+
+button.addEventListener("click", () => {
+  count += 1;
+  countText.textContent = count;
+});
+```
+
+5. React version (for later state practice)
+```jsx
+import { useState } from "react";
+
+function LikeButton() {
+  const [count, setCount] = useState(0);
+
+  return (
+    <button onClick={() => setCount(count + 1)}>
+      Likes: {count}
+    </button>
+  );
+}
+
+export default LikeButton;
+```
+
+6. Practice tasks
+- Explain the difference between JavaScript and React.
+- Build a small click counter in plain JavaScript.
+- Later rebuild the same counter using React.

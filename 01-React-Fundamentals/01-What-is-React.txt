@@ -1,0 +1,27 @@
+CONCEPT 01: WHAT IS REACT JS?
+
+1. Definition
+React is a JavaScript library for building user interfaces. It helps developers create reusable UI pieces called components. React is maintained by Meta and the open-source community.
+
+2. Why do developers use it?
+- Build interfaces from reusable components.
+- Update the UI when application data changes.
+- Organize large interfaces into smaller pieces.
+- Use a large ecosystem of tools and libraries.
+
+3. Important points
+- React is a UI library, not a complete full-stack framework.
+- React itself does not provide routing or backend/database features.
+- React applications are written using JavaScript and commonly JSX.
+- React can be used for web, native mobile, and other UI environments through related tools.
+
+4. Small example
+A product card, navbar, and footer can each be separate components and then combined into a page.
+
+5. Practice tasks
+- Explain React in your own words in 3-4 sentences.
+- List three places where a React interface could be useful.
+- Identify five reusable UI parts on an e-commerce website.
+
+6. Real-world use
+Dashboards, e-commerce stores, social applications, learning platforms, and admin panels.

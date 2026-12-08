@@ -1,0 +1,25 @@
+CONCEPT 13: REACT DEVELOPER TOOLS
+
+1. Definition
+React Developer Tools is a browser extension that helps inspect React component trees, props, state, and profiling information.
+
+2. Main panels
+- Components: inspect the component hierarchy and view props/state where available.
+- Profiler: record rendering activity and investigate performance.
+
+3. Why it matters
+It helps you understand component structure, inspect changing values, and investigate unnecessary rendering work.
+
+4. Basic workflow
+- Install React Developer Tools for your browser.
+- Open your React application.
+- Open browser DevTools.
+- Select the Components tab.
+- Select a component and inspect its props and hooks.
+- Use Profiler when investigating performance.
+
+5. Practice tasks
+- Install the extension.
+- Inspect App and one child component.
+- Change a state value and observe it in Components.
+- Record a short profile of a button interaction.

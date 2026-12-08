@@ -1,0 +1,44 @@
+CONCEPT 08: UNDERSTANDING PACKAGE.JSON
+
+1. Definition
+package.json stores project information, scripts, and dependency declarations for a Node-based project.
+
+2. Example
+```json
+{
+  "name": "react-practice",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "installed-version",
+    "react-dom": "installed-version"
+  },
+  "devDependencies": {
+    "vite": "installed-version"
+  }
+}
+```
+
+The version labels above are explanatory placeholders; your generated package.json contains actual version numbers.
+
+3. Important fields
+- name: project name.
+- version: project version.
+- private: prevents accidental publishing when true.
+- scripts: named commands that can be run with npm run.
+- dependencies: packages needed by the application at runtime.
+- devDependencies: packages mainly needed during development/build.
+
+4. package.json vs package-lock.json
+package.json describes dependency ranges and project metadata. package-lock.json records the resolved dependency tree to support repeatable installs.
+
+5. Practice tasks
+- Find the scripts section in your project.
+- Add a script named "hello" that runs a simple Node command.
+- Run it using npm run hello.
+- Explain dependencies vs devDependencies.

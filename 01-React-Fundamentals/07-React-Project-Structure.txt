@@ -1,0 +1,42 @@
+CONCEPT 07: UNDERSTANDING REACT PROJECT STRUCTURE
+
+A typical Vite React JavaScript project looks like this:
+
+```text
+my-react-app/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+├── package-lock.json
+└── vite.config.js
+```
+
+1. public/
+Static files served as-is, such as a favicon.
+
+2. src/
+Your application source code. Components, styles, hooks, and application logic usually live here.
+
+3. main.jsx
+The entry point that creates the React root and renders the top-level App component.
+
+4. App.jsx
+A common place for the root application component. You can split it into many smaller components as the app grows.
+
+5. index.css / App.css
+Global styles and component/application styles.
+
+6. package.json
+Project metadata, scripts, and dependency declarations.
+
+7. Practice tasks
+- Open every listed file and identify its responsibility.
+- Change the heading in App.jsx.
+- Add a new Header.jsx component and render it from App.jsx.
+- Add a CSS class and style the heading.

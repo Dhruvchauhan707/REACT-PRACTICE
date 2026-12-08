@@ -1,0 +1,54 @@
+CONCEPT 10: JSX RULES AND SYNTAX
+
+1. Return one parent element
+A component must return one enclosing JSX element. Use a div or Fragment.
+
+```jsx
+function Profile() {
+  return (
+    <>
+      <h1>Dhruv</h1>
+      <p>React learner</p>
+    </>
+  );
+}
+```
+
+2. Close all tags
+```jsx
+<img src="/logo.png" alt="Logo" />
+<input type="text" />
+```
+
+3. Use className
+In JSX, use className instead of HTML's class attribute.
+```jsx
+<h1 className="title">Hello</h1>
+```
+
+4. Use camelCase for many DOM event props
+```jsx
+<button onClick={handleClick}>Click</button>
+```
+
+5. JavaScript expressions use curly braces
+```jsx
+const name = "Dhruv";
+
+function Greeting() {
+  return <h1>Hello, {name}</h1>;
+}
+```
+
+6. Inline style uses a JavaScript object
+```jsx
+<p style={{ color: "teal", fontSize: "20px" }}>
+  Styled text
+</p>
+```
+
+7. Practice tasks
+- Fix a JSX example with missing closing tags.
+- Replace class with className.
+- Add an inline style object.
+- Return two sibling elements using a Fragment.

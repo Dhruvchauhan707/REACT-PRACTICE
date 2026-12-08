@@ -1,0 +1,22 @@
+CONCEPT 02: WHY USE REACT?
+
+1. Main advantages
+- Component-based: split a screen into reusable components.
+- Declarative UI: describe what the UI should look like for the current data.
+- Efficient updates: React coordinates UI updates when state or props change.
+- Ecosystem: many libraries exist for routing, forms, data fetching, and testing.
+- Developer tools: browser extensions help inspect component trees and state.
+
+2. Example
+Instead of manually changing several DOM elements after a cart quantity changes, keep the quantity in React state and render the UI from that value.
+
+3. Limitations / things to understand
+- React does not automatically solve application architecture.
+- Developers must learn state, rendering, effects, and data flow.
+- Additional libraries may be needed for routing or server-state management.
+- Poor component design can still create hard-to-maintain code.
+
+4. Practice tasks
+- Write five benefits of React.
+- Write two situations where plain JavaScript may be enough.
+- Describe why reusable components help a team.

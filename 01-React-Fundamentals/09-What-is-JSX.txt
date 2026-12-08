@@ -1,0 +1,24 @@
+CONCEPT 09: WHAT IS JSX?
+
+1. Definition
+JSX is a syntax extension used with JavaScript that lets you write markup-like UI descriptions inside JavaScript files. React projects commonly use JSX to describe elements.
+
+2. Example
+```jsx
+function Welcome() {
+  return <h1>Hello, React!</h1>;
+}
+```
+
+3. JSX is not HTML
+JSX looks similar to HTML, but it follows JavaScript-oriented rules and is transformed by build tools into JavaScript that React can use.
+
+4. Why use JSX?
+- UI structure stays close to component logic.
+- JavaScript expressions can be embedded.
+- Complex interfaces are easier to read when split into components.
+
+5. Practice tasks
+- Create a Welcome component that returns a heading.
+- Add a paragraph below the heading.
+- Display a JavaScript variable inside the JSX.

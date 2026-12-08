@@ -1,0 +1,40 @@
+CONCEPT 06: NODE.JS, NPM AND VITE SETUP
+
+1. Node.js
+Node.js lets JavaScript run outside the browser. Development tools such as Vite use Node.js.
+
+2. npm
+npm is a package manager commonly installed with Node.js. It installs and manages project dependencies and runs scripts.
+
+3. Vite
+Vite is a frontend development tool that provides a fast development server and a production build process.
+
+4. Check installation
+```bash
+node -v
+npm -v
+```
+
+5. Create a React JavaScript project
+```bash
+npm create vite@latest my-react-app -- --template react
+cd my-react-app
+npm install
+npm run dev
+```
+
+6. Useful commands
+```bash
+npm run dev       # start local development server
+npm run build     # create production build
+npm run preview   # preview production build locally
+```
+
+7. Important
+Do not confuse Node.js with React. Node.js runs development tools and can run backend JavaScript; React builds user interfaces.
+
+8. Practice tasks
+- Check your Node and npm versions.
+- Create a Vite React project named react-practice.
+- Run it and open the local URL shown in the terminal.
+- Run npm run build and inspect the generated dist folder.

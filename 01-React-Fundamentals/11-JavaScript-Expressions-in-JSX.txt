@@ -1,0 +1,43 @@
+CONCEPT 11: JAVASCRIPT EXPRESSIONS IN JSX
+
+1. Definition
+Use curly braces {} inside JSX to evaluate a JavaScript expression and display its result.
+
+2. Variables
+```jsx
+const userName = "Dhruv";
+
+function App() {
+  return <h1>Welcome, {userName}</h1>;
+}
+```
+
+3. Calculations
+```jsx
+function Total() {
+  const price = 100;
+  const quantity = 3;
+
+  return <p>Total: {price * quantity}</p>;
+}
+```
+
+4. Function calls
+```jsx
+function formatName(name) {
+  return name.toUpperCase();
+}
+
+function App() {
+  return <h2>{formatName("dhruv")}</h2>;
+}
+```
+
+5. Expressions vs statements
+Expressions produce a value, such as 2 + 3 or user.name. Statements perform actions or control flow, such as if statements and for loops. Use expressions inside JSX; prepare more complex logic before the return.
+
+6. Practice tasks
+- Display your name and age from variables.
+- Display the result of a multiplication.
+- Call a function from JSX to format a username.
+- Create a variable that stores whether a user is logged in and display an appropriate message.
